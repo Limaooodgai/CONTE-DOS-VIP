@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pack Exclusivo</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  padding: 20px;
+}
+.box {
+  background: #fff;
+  max-width: 480px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+.price {
+  font-size: 32px;
+  color: #28a745;
+  margin: 20px 0;
+}
+.btn {
+  display: block;
+  background: #28a745;
+  color: #fff;
+  padding: 16px;
+  font-size: 18px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+.btn:hover {
+  background: #218838;
+}
+.benefits {
+  text-align: left;
+  margin-top: 20px;
+}
+.benefits li {
+  margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1>🔥 Pack Exclusivo 🔥</h1>
+
+  <p>Tenha acesso imediato a um pack completo feito para quem quer resultados rápidos.</p>
+
+  <ul class="benefits">
+    <li>✅ Conteúdo 100% digital</li>
+    <li>✅ Acesso imediato após pagamento</li>
+    <li>✅ Funciona no celular</li>
+    <li>✅ Atualizações futuras inclusas</li>
+  </ul>
+
+  <div class="price">R$ 19,99</div>
+
+  <a class="btn" href="SEU_LINK_DE_PAGAMENTO" target="_blank">
+    Comprar agora
+  </a>
+
+  <p style="font-size:14px; margin-top:15px;">
+    Pagamento seguro via Pix ou Cartão
+  </p>
+</div>
+
+</body>
+</html>
